@@ -1,5 +1,5 @@
 # Welcome to the Eco Block Chain wiki!
-This wiki gives an overview of what the Eco Block Chain is capable of
+This wiki gives an overview of what the Eco Block Chain is capable of, and how you can get involved!
 
 ## Tools used
 **Ethereum**
