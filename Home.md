@@ -3,7 +3,7 @@ This wiki gives an overview of what the Eco Block Chain is capable of
 
 ## Tools used
 **Ethereum**
-* For the purpose of providing consensus and value.
+* For the purpose of providing consensus and value. Learning link: https://drive.google.com/open?id=1L_0LQ7tlbGzZtc0E2pQOX-FrUmXf1AlP 
 
 **IPFS**
 * Decentralized file storage. Learning link: https://ipfs.io/
